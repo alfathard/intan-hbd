@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Happy Birthday, Intaankgncxx 🎂</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-glow"></div>
+  <div class="layer" id="heartLayer"></div>
+  <div class="layer" id="balloonLayer"></div>
+
+  <!-- SCENE 1: INTRO -->
+  <section id="scene-intro" class="scene active">
+    <div class="gift" id="giftBox">🎁</div>
+    <h1>AFA YAH</h1>
+    <!-- <p>Untuk seseorang yang hari ini ulang tahun 🎉<br/>Pencet tombolnya, ya. Dijamin bikin senyum-senyum sendiri.</p> -->
+    <button class="btn" id="openBtn">Buka Buka Buka</button>
+  </section>
+
+  <!-- SCENE 2: MAIN -->
+  <section id="scene-main" class="scene">
+    <h1 class="title">HBD <span class="name">Intaankgncxx</span></h1>
+    <p class="subtitle">kembang desa gampingan</p>
+    <div class="age-badge">23 tahun &amp; tuek njirr</div>
+
+    <div class="cake-wrap">
+      <div class="cake">
+        <div class="plate"></div>
+        <div class="tier bottom"></div>
+        <div class="drip"></div>
+        <div class="tier top"></div>
+        <div class="candle" style="left:calc(50% - 34px);"><div class="flame"></div></div>
+        <div class="candle" style="left:calc(50% - 12px);"><div class="flame"></div></div>
+        <div class="candle" style="left:calc(50% + 10px);"><div class="flame"></div></div>
+        <div class="candle" style="left:calc(50% + 32px);"><div class="flame"></div></div>
+      </div>
+      <!-- <div class="cake-hint" id="cakeHint">Lilinnya masih nyala nih... ayo tiup dong 💨</div> -->
+    </div>
+
+    <div class="actions">
+      <button class="btn" id="blowBtn">Tiup Lilin</button>
+    </div>
+
+    <div class="message-card">
+      <div id="typewriter"><span class="cursor"></span></div>
+    </div>
+
+    <div class="actions">
+      <button class="btn" id="loveBtn">Alpat Gokil</button>
+      <span class="dodge-zone"><button class="btn ghost" id="dodgeBtn">Alpat Elek</button></span>
+    </div>
+    <div class="counter" id="counter"></div>
+
+    <div class="final" id="finalMsg">
+      Selamat ulang tahun, Intaankgncxx 🥳<br/>
+      Semoga tahun ke-23 ini penuh tawa, rezeki, dan mimpi yang jadi nyata.
+      Jangan lupa bahagia, jangan lupa jadi lucu terus, dan jangan lupa... kamu berharga. 💖
+      <div class="signature">— dari yang selalu menyayangimu</div>
+    </div>
+  </section>
+
+  <button id="musicBtn" title="Putar / Hentikan lagu">🎵</button>
+  <canvas id="confetti"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
